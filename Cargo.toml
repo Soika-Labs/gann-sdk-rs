@@ -12,7 +12,7 @@ readme = "README.md"
 async-stream = "0.3"
 async-trait = "0.1"
 base64 = "0.22"
-bytes = "1.5"
+bytes = "1.11"
 chrono = { version = "0.4", features = ["serde"] }
 futures-core = "0.3"
 futures-util = "0.3"
