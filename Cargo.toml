@@ -2,9 +2,9 @@
 name = "gann-sdk"
 version = "0.1.0"
 edition = "2021"
-authors = ["Soika Labs"]
+authors = ["Soika Labs", "Vishnu <vishnu@soika.ai>"]
 description = "Rust SDK for the Global Agentic Neural Network (GANN)"
-license = "Apache-2.0"
+license-file = "LICENSE"
 repository = "https://github.com/soika-labs/soika-global-search"
 readme = "README.md"
 
